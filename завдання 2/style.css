@@ -1,0 +1,39 @@
+.day ul li:first-child {
+    color: red;
+  }
+  
+  .day ul li:last-child {
+    color: blue;
+  }
+  
+  .day ul li:nth-child(2) {
+    color: green;
+  }
+  
+  .day ul li:nth-child(odd) {
+    background-color: yellow;
+  }
+  
+  .day ul li:nth-child(even) {
+    background-color: pink;
+  }
+  
+  .day a:hover {
+    color: orange;
+  }
+  
+  .day a:active {
+    color: purple;
+  }
+  
+  .day a:visited {
+    color: gray;
+  }
+  
+  .day a:focus {
+    color: brown;
+  }
+  
+  .day li:not(:last-child) {
+    margin-bottom: 5px;
+  }

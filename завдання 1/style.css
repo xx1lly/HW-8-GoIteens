@@ -1,0 +1,19 @@
+.text-box h3:first-child {
+    color: pink;
+  }
+  
+  #greycol {
+    color: grey;
+  }
+  
+  .text-box div p {
+    color: red;
+  }
+  
+  .text-box p:nth-of-type(3) {
+    color: green;
+  }
+  
+  .yellow {
+    color: yellow;
+  }
